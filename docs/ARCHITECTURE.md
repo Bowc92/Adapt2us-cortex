@@ -126,3 +126,6 @@ docs/                architecture and provenance
 ```
 
 The module tree above is a roadmap; only directories actually committed should be described as implemented.
+
+## Independent Deploy product directive
+Deploy is a distinct standalone engineering product; Cortex consumes its versioned capabilities but does not own its runtime. The existing Cortex deployment copy is a compatibility snapshot. Follow [the product boundary](DEPLOY_PRODUCT_BOUNDARY.md) for extraction, canonical ownership and integration. Do not introduce a mandatory Cortex dependency in Deploy.
