@@ -1,0 +1,4 @@
+# Source provenance and public boundary
+The generic deployment planner, read-only provider inventory, two test modules and upstream candidate register were extracted from the earlier ADAPT2US Deploy work. They are original generic coordination code; no upstream library code is vendored. The public example manifest uses synthetic domains and project names. The private master repository retains actual ecosystem mappings, source synchronization and existing deployment integration. No private Cortex website runtime source, prompts, account data, secrets, real customer records or deployment inventory was copied. Integration into the existing website should occur via reviewed versioned adapters, not by publishing its source.
+
+Open-source licensing is an owner decision. MIT was proposed but has not been applied. Review rights and upstream license/notice obligations before releasing or accepting contributions. No claim of installed upstream components.
