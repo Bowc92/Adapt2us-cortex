@@ -129,3 +129,29 @@ The module tree above is a roadmap; only directories actually committed should b
 
 ## Independent Deploy product directive
 Deploy is a distinct standalone engineering product; Cortex consumes its versioned capabilities but does not own its runtime. The existing Cortex deployment copy is a compatibility snapshot. Follow [the product boundary](DEPLOY_PRODUCT_BOUNDARY.md) for extraction, canonical ownership and integration. Do not introduce a mandatory Cortex dependency in Deploy.
+
+## Recovered EIL brain architecture — consolidated responsibilities
+
+The earlier EIL/Core Brain design is preserved here as a conceptual predecessor. Cortex owns orchestration, not the entire shared platform or every reasoning model.
+
+```mermaid
+flowchart TD
+ A[Goals and authorized sensory signals] --> T[Thalamus - event intake]
+ T --> P[Prefrontal - executive plan]
+ H[Hippocampus - scoped memory] <--> P
+ P --> B[Basal ganglia - capability selection]
+ P --> R[Reasoning via ADAPT2US AI]
+ B --> G{Risk and permission gate}
+ R --> G
+ G -->|Authorized| M[Motor - scoped capability adapter]
+ G -->|Review| U[Human approval]
+ G -->|Denied| X[Audit and stop]
+ U --> G
+ M --> C[Cerebellum - verify and recover]
+ C --> H
+ C --> S[Autonomic - resource and health management]
+ M --> D[Deploy - engineering operations]
+ M --> V[VELA - persistent missions]
+ M --> E[Independent product APIs]
+```
+Keep the original local-first, resource-aware, independently operable products and understand/discover/compare/verify/execute/remember loop. Model provider routing belongs in ADAPT2US AI; release operations in Deploy. VELA mission coordination remains separately marketable, with shared orchestration boundaries to be tested. No biological simulation, unrestricted self-modification, cross-product data access or deployed autonomy is implied.
