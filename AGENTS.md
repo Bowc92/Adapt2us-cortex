@@ -5,3 +5,7 @@ When the owner says "sync my repos", use the authorized private ADAPT2US platfor
 
 ## Independent Deploy product directive
 Deploy is a distinct standalone engineering product; Cortex consumes its versioned capabilities but does not own its runtime. The existing Cortex deployment copy is a compatibility snapshot. Follow [the product boundary](docs/DEPLOY_PRODUCT_BOUNDARY.md) for extraction, canonical ownership and integration. Do not introduce a mandatory Cortex dependency in Deploy.
+
+## Consolidated ownership and recovery directive — 2026-12-13
+Cortex owns executive planning, policy, task graph, scoped memory, event routing, risk and feedback. Preserve historical EIL brain metaphor including thalamic signals, basal-ganglia capability selection, hippocampal memory, motor execution, cerebellar verification and autonomic recovery. ADAPT2US AI owns model gateway, Deploy owns engineering execution and VELA owns proposed mission graph. Local copies of Deploy are compatibility snapshots; do not develop a duplicate engine.
+Follow the ADAPT2US framework v1.1 master ownership map when authorized access exists. Preserve original source and evidence; historical concepts are not authorization to duplicate another product. Integrate through versioned, tenant-scoped interfaces. Audit current worktrees, branches, tests and licenses before merging; do not delete unrecovered work. No claim of deployed interoperability from documentation.
