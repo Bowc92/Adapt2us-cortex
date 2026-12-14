@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "repository": "Bowc92/Adapt2us-cortex",
+  "productId": "cortex",
+  "scope": "historical-routing-only; preserve existing source and architecture",
+  "primaryRecords": [],
+  "relatedRecords": [
+    {
+      "id": "P007",
+      "name": "Essential Intelligence Layer",
+      "role": "reference-only"
+    },
+    {
+      "id": "P008",
+      "name": "Universal Capability Index",
+      "role": "reference-only"
+    },
+    {
+      "id": "P025",
+      "name": "Vela / FreeGate memory approach",
+      "role": "reference-only"
+    }
+  ],
+  "aliasGroups": [
+    {
+      "aliases": [
+        "APTUS ADAP2US",
+        "AetherOS",
+        "AdaptOS Universal",
+        "ADAPT2US Core",
+        "ADAPTUS",
+        "ADAP2US",
+        "AdaptiveAI-DayZero",
+        "Adaptis-Day-Zero",
+        "Adaptis-UI-v0.2"
+      ],
+      "role": "integration-reference",
+      "note": "legacy workspace names; no separate product; Core is not a current public brand"
+    },
+    {
+      "aliases": [
+        "NeuroCore",
+        "Neural Core",
+        "EIL",
+        "Essential Intelligence Layer",
+        "Central Intelligence Core",
+        "Universal Capability Index"
+      ],
+      "role": "current-destination-or-custody",
+      "note": "shared contracts and executive runtime; distinct responsibilities"
+    },
+    {
+      "aliases": [
+        "The Unbreakable",
+        "Motor Cortex",
+        "Autonomic Cortex"
+      ],
+      "role": "current-destination-or-custody",
+      "note": "historical recovery architecture, no separate repo"
+    },
+    {
+      "aliases": [
+        "Super AI",
+        "Forge AI",
+        "Forge Nano",
+        "Forge Standard",
+        "Forge Pro",
+        "Forge Workstation",
+        "Model Mesh"
+      ],
+      "role": "integration-reference",
+      "note": "Forge AI spans independent components; tiers are targets"
+    },
+    {
+      "aliases": [
+        "Forge Bootstrap Builder",
+        "Bootstrap Builder",
+        "Autonomous Software Factory"
+      ],
+      "role": "integration-reference",
+      "note": "engineering workbench lineage, not a new commercial product"
+    },
+    {
+      "aliases": [
+        "ADAPT2US Companion",
+        "Companion"
+      ],
+      "role": "integration-reference",
+      "note": "workspace interface, not independent product"
+    }
+  ],
+  "architecture": {
+    "path": "docs/history/CONSOLIDATED_ARCHITECTURE.md",
+    "baselineBlobSha": "836e80147d0c2cc4a17c2080c751213204acf432"
+  },
+  "rule": "Historical names are discovery keys, not separate products or proof of migrated code. Keep original branches, source, licenses and existing behavior. Do not change runtime or publish private archives based on this index."
+}
